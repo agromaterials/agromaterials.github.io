@@ -62,7 +62,7 @@ Every post always has a cover. If the post has `thumbnail: file.jpg` in front ma
 **Photo sizes (keep the site fast):** use **WebP** for every photo and logo (owner already works in WebP; quality about 65-80, `method=6`). Keep JPEG/PNG only where WebP is not reliable (the social preview `og-logo.jpg`, favicon and apple-touch PNGs). `thumbnail` = article hero, about 1100 px wide, under about 120 KB.
 `thumbnail_card` = blog list card, 640x360, under about 50 KB (the list uses it; the first card loads eagerly, the rest lazily). Inline
 photos about 1000 px wide, under about 120 KB. Team photos square about 240 px (director portrait about 490x612), under about 40 KB. Never put a full-size camera photo in the repo. Use a new file name when replacing a photo (browser cache).
-A post can also set `cover: logo` in front matter to show the group logo centred on the hexagon tile (used by the welcome post). Otherwise `_includes/post-cover.html` shows a **static** illustration (bamboo / coffee / coconut) chosen by front-matter `illus:`,
+A post can also set `cover: logo` in front matter to show the group logo centred on the hexagon tile (no post uses it now; the welcome post that did was removed on 2026-12-01). Otherwise `_includes/post-cover.html` shows a **static** illustration (bamboo / coffee / coconut) chosen by front-matter `illus:`,
 then by tags (bamboo, composite, fiber / coffee, agro, machine / coconut, ginger), then by title length. Never leave a post without a cover.
 
 ## Posts, news links, and dates
