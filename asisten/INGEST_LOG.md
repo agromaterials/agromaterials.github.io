@@ -1,0 +1,8 @@
+# INGEST_LOG
+
+Catat foto atau file yang masuk ke repo. Nama file situs tidak diubah ke format tanggal agar tautan tidak putus. Foto mengikuti aturan WebP di `CLAUDE.md`.
+
+| Tanggal | Nama asli | File di repo | Catatan |
+|---|---|---|---|
+| 2026-12-01 | Drive "Agromaterials Research Group Social Media" > 2026-11-30_website_bimtek-cushioning-jerami (artikel.md, img/*.webp, baca saja) | `_posts/2026-11-30-bimtek-icare-cushioning-jerami-soppeng.md`; foto `assets/img/blog/bimtek-cushioning-{hero-1100,pembukaan-1000,materi1-1000,materi3-5-1000,esf-800,alat-600,card}.webp` | Foto dikompres ulang (65 sampai 104 KB), kartu 640x360 dibuat dari hero. Teks ditulis ulang ke blok EN dan ID, titik dua dihapus. Aturan isi dari README paket: tanpa rincian per hari, tanpa jumlah peserta, praktik tidak disebut. Mitra CV NAF Trinergi Group |
+| 2026-12-01 | foto materi 1 dari pemilik (chat), 1600x1200 | `assets/img/blog/bimtek-cushioning-materi1b-1000.webp` (57 KB) | Menggantikan `bimtek-cushioning-materi1-1000.webp` (dihapus). Nama baru agar cache browser tidak menahan foto lama |

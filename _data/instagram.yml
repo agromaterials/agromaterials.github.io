@@ -1,0 +1,20 @@
+# Home Instagram gallery. Written by tools/fetch_instagram.py (workflow Update Instagram gallery), do not edit by hand.
+# Updated 2026-11-30 08:08 UTC from the Instagram feed.
+enabled: true
+tiles:
+  - image: "social/ig-18146601298609615.webp"
+    alt: "Usaha maju, alam dan warga tetap terjaga 🌱🤝 Materi ke-6 dari Bimtek Cushioning Jerami di Soppeng. Irmawaty..."
+    url: "https://www.instagram.com/p/DgUYCeeEZOv/"
+    type: carousel
+  - image: "social/ig-17982680249915500.webp"
+    alt: "Kemasan bukan sekadar bungkus, kemasan ikut menjual! 📦✨ Materi ke-5 dari Bimtek Cushioning Jerami di Soppeng..."
+    url: "https://www.instagram.com/p/DgRb3CiEQY-/"
+    type: carousel
+  - image: "social/ig-18133294988312465.webp"
+    alt: "Mesin aman, produksi lancar! ⚙️⚡ Materi ke-4 dari Bimtek Cushioning Jerami di Soppeng. Ir. Julianti..."
+    url: "https://www.instagram.com/p/DgRblH3EUjN/"
+    type: carousel
+  - image: "social/ig-17920994535469779.webp"
+    alt: "Panen padi, panen juga jeraminya! 🌾 Materi ke-3 dari Bimtek Cushioning Jerami di Soppeng. Syardah Ugra Al..."
+    url: "https://www.instagram.com/p/DgQ70i0jgC8/"
+    type: carousel
