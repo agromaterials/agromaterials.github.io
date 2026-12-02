@@ -1,7 +1,11 @@
 # Home Instagram gallery. Written by tools/fetch_instagram.py (workflow Update Instagram gallery), do not edit by hand.
-# Updated 2026-12-01 01:53 UTC from the Instagram feed.
+# Updated 2026-12-02 02:11 UTC from the Instagram feed.
 enabled: true
 tiles:
+  - image: "social/ig-18172788382462076.webp"
+    alt: "Jerami sisa panen, diolah jadi kemasan pelindung 🌾📦 Politeknik ATI Makassar melalui Agromaterials Research..."
+    url: "https://www.instagram.com/p/DgYwI9gk4em/"
+    type: carousel
   - image: "social/ig-18146601298609615.webp"
     alt: "Usaha maju, alam dan warga tetap terjaga 🌱🤝 Materi ke-6 dari Bimtek Cushioning Jerami di Soppeng. Irmawaty..."
     url: "https://www.instagram.com/p/DgUYCeeEZOv/"
@@ -13,8 +17,4 @@ tiles:
   - image: "social/ig-18133294988312465.webp"
     alt: "Mesin aman, produksi lancar! ⚙️⚡ Materi ke-4 dari Bimtek Cushioning Jerami di Soppeng. Ir. Julianti..."
     url: "https://www.instagram.com/p/DgRblH3EUjN/"
-    type: carousel
-  - image: "social/ig-17920994535469779.webp"
-    alt: "Panen padi, panen juga jeraminya! 🌾 Materi ke-3 dari Bimtek Cushioning Jerami di Soppeng. Syardah Ugra Al..."
-    url: "https://www.instagram.com/p/DgQ70i0jgC8/"
     type: carousel
