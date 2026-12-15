@@ -43,8 +43,8 @@ lab:
   # Reference USD/IDR rate shown only when the live rate cannot be fetched (update now and then)
   # Optional: link of a Google Sheet "published to the web" as CSV whose cell A1 is =GOOGLEFINANCE("CURRENCY:USDIDR"); tried before the other rate services
   usd_idr_sheet: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQydZsJ0V_2xyU_WTfc_vDsl-Jnp387bOgLqpPGn-9Rk4VY7-p6nGvsTmDygosK8kr5hJecuTkV0F7t/pub?gid=868346548&single=true&output=csv"
-  usd_idr_fallback: 18100
-  usd_idr_fallback_date: "2026-11-06"
+  usd_idr_fallback: 18434
+  usd_idr_fallback_date: "2026-12-15"
   # Contact form (Web3Forms, free). Paste the access key that Web3Forms emails to agromaterialsrg@atim.ac.id.
   # Empty = the form is hidden and the Contact page shows the email address only. The key is meant to be public.
   # Google Search Console verification token (the content value of the HTML tag method); empty = no tag
