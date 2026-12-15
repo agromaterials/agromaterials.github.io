@@ -1,67 +1,85 @@
 ---
 layout: post
-title: "Agromaterials Research Group Joins the Claude Team Plan for Scientists Program"
-seo_title: "Agromaterials Group Joins Claude Team Plan for Scientists"
-title_id: "Agromaterials Research Group Bergabung dalam Program Claude Team Plan for Scientists"
-summary: "Agromaterials Research Group, Politeknik ATI Makassar, has signed up for the Claude Team plan for scientists and holds 25 seats for its research team. Here is what the program is and how a principal investigator can apply."
-summary_id: "Agromaterials Research Group, Politeknik ATI Makassar, telah mendaftar di program Claude Team plan for scientists dan memperoleh 25 seat untuk tim risetnya. Berikut penjelasan program dan cara peneliti utama mendaftar."
+title: "What the Claude Team Plan for Scientists Offers and How Researchers Can Apply"
+seo_title: "Claude Team Plan for Scientists and How to Apply"
+title_id: "Mengenal Program Claude Team Plan for Scientists dan Cara Peneliti Mendaftar"
+summary: "A guide to the Claude Team plan for scientists, a program of Anthropic for research groups. It covers what the seats include, who is eligible, and how a principal investigator applies. Agromaterials Research Group has signed up with 25 seats."
+summary_id: "Panduan program Claude Team plan for scientists dari Anthropic untuk kelompok riset. Isinya mencakup apa saja yang didapat dari seat, siapa yang memenuhi syarat, dan cara peneliti utama mendaftar. Agromaterials Research Group telah mendaftar dengan 25 seat."
 author: Agromaterials Research Group
 tags: [Claude, Anthropic, research tools, grant]
 tags_id: [Claude, Anthropic, perangkat riset, hibah]
 illus: bamboo
 ---
 <div data-lang="en" markdown="1">
-**Makassar, 15 December 2026** — Agromaterials Research Group, Politeknik ATI Makassar, has joined the Claude Team plan for scientists, a program of Anthropic that gives research groups at academic and nonprofit institutions access to Claude for their whole team. The group signed up on 15 December 2026 and holds 25 seats, made up of one Premium seat and 24 Standard seats.
-
-The program was announced on 27 August 2026 and opened an initial 10,000 seats for scientists around the world. Anthropic has said it plans to extend the program beyond the initial 10,000 seats over the coming months. The full details are on the [program page](https://claude.com/programs/team-plan-for-scientists).
+**Makassar, 15 December 2026** — Anthropic announced the Claude Team plan for scientists on 27 August 2026, opening an initial 10,000 seats for scientists around the world. Agromaterials Research Group, Politeknik ATI Makassar, has signed up and holds 25 seats, made up of one Premium seat and 24 Standard seats. This article explains what the program offers and how a researcher can apply.
 </div>
 
 <div data-lang="id" markdown="1">
-**Makassar, 15 Desember 2026** — Agromaterials Research Group, Politeknik ATI Makassar, telah bergabung dalam program Claude Team plan for scientists milik Anthropic, yang memberi kelompok riset di institusi akademik dan nirlaba akses ke Claude untuk seluruh timnya. Grup mendaftar pada 15 Desember 2026 dan memperoleh 25 seat, terdiri dari satu seat Premium dan 24 seat Standard.
-
-Program ini diumumkan pada 27 Agustus 2026 dan membuka 10.000 seat tahap awal bagi ilmuwan di seluruh dunia. Anthropic menyatakan berencana memperluas program ini melampaui 10.000 seat awal dalam beberapa bulan ke depan. Rincian lengkapnya ada di [halaman program](https://claude.com/programs/team-plan-for-scientists).
+**Makassar, 15 Desember 2026** — Anthropic mengumumkan program Claude Team plan for scientists pada 27 Agustus 2026, dengan membuka 10.000 seat tahap awal bagi ilmuwan di seluruh dunia. Agromaterials Research Group, Politeknik ATI Makassar, telah mendaftar dan memperoleh 25 seat, terdiri dari satu seat Premium dan 24 seat Standard. Artikel ini menjelaskan apa yang ditawarkan program dan bagaimana peneliti dapat mendaftar.
 </div>
 
 <div data-lang="en" markdown="1">
-## What the program offers
+## What the program is
 
-Standard seats are free to start, and Premium seats cost US$15 per month, with five times more usage and higher limits for long-running analyses. The promotional pricing applies for 12 months from sign-up. After that, seats renew at the then-current price for the plan, and the workspace admin is notified beforehand.
-
-The seats include access to Claude Science, Claude Code, and Claude Cowork, together with shared projects, central billing, and single sign-on. According to the program page, Claude does not train on the conversations, uploaded files, or research data of the group, and admins can set data retention policies.
+The Claude Team plan for scientists is a Team plan offered at a discounted rate to research groups at academic and nonprofit institutions. The principal investigator (PI) applies once, and after approval the PI adds the members of the group to a shared workspace. Each group can have between 1 and 25 seats. Anthropic has said it plans to extend the program beyond the initial 10,000 seats over the coming months. The official description is on the [program page](https://claude.com/programs/team-plan-for-scientists).
 </div>
 
 <div data-lang="id" markdown="1">
-## Apa yang ditawarkan program
+## Apa itu program ini
 
-Seat Standard gratis untuk memulai, dan seat Premium berharga US$15 per bulan, dengan pemakaian lima kali lebih banyak dan batas lebih tinggi untuk analisis yang berjalan lama. Harga promo berlaku selama 12 bulan sejak pendaftaran. Setelah itu seat diperpanjang dengan harga plan yang berlaku saat itu, dan admin workspace diberi tahu terlebih dahulu.
-
-Seat tersebut mencakup akses ke Claude Science, Claude Code, dan Claude Cowork, bersama proyek bersama, penagihan terpusat, dan single sign-on. Menurut halaman program, Claude tidak dilatih dengan percakapan, berkas yang diunggah, atau data riset grup, dan admin dapat mengatur kebijakan penyimpanan data.
+Claude Team plan for scientists adalah Team plan yang ditawarkan dengan harga bersubsidi kepada kelompok riset di institusi akademik dan nirlaba. Peneliti utama (principal investigator atau PI) mendaftar satu kali, dan setelah disetujui, PI menambahkan anggota grup ke workspace bersama. Setiap grup dapat memiliki 1 sampai 25 seat. Anthropic menyatakan berencana memperluas program ini melampaui 10.000 seat awal dalam beberapa bulan ke depan. Deskripsi resminya ada di [halaman program](https://claude.com/programs/team-plan-for-scientists).
 </div>
 
 <div data-lang="en" markdown="1">
-## How a principal investigator can apply
+## What it offers
 
-The application is made by the principal investigator (PI) or an equivalent lab lead, not by individual members.
+- **Standard seats** are free to start.
+- **Premium seats** cost US$15 per month, with five times more usage and higher limits for long-running analyses.
+- Access to Claude Science, Claude Code, and Claude Cowork, together with connectors and shared projects.
+- Central billing and administration, and single sign-on.
+- According to the program page, Claude does not train on the conversations, uploaded files, or research data of the group, and admins can set data retention policies.
+- Up to 25 seats per group, so a whole lab can work in one workspace.
+
+The promotional pricing applies for 12 months from sign-up. After that, seats renew at the then-current price for the plan, and the workspace admin is notified beforehand.
+</div>
+
+<div data-lang="id" markdown="1">
+## Apa yang ditawarkan
+
+- **Seat Standard** gratis untuk memulai.
+- **Seat Premium** berharga US$15 per bulan, dengan pemakaian lima kali lebih banyak dan batas lebih tinggi untuk analisis yang berjalan lama.
+- Akses ke Claude Science, Claude Code, dan Claude Cowork, bersama konektor dan proyek bersama.
+- Penagihan dan administrasi terpusat, serta single sign-on.
+- Menurut halaman program, Claude tidak dilatih dengan percakapan, berkas yang diunggah, atau data riset grup, dan admin dapat mengatur kebijakan penyimpanan data.
+- Hingga 25 seat per grup, sehingga satu lab dapat bekerja dalam satu workspace.
+
+Harga promo berlaku selama 12 bulan sejak pendaftaran. Setelah itu seat diperpanjang dengan harga plan yang berlaku saat itu, dan admin workspace diberi tahu terlebih dahulu.
+</div>
+
+<div data-lang="en" markdown="1">
+## Who can apply and how
+
+Eligible applicants are PIs or equivalents at accredited universities and nonprofit research institutes in the natural sciences, mathematics, computer science, engineering, and related fields. For-profit companies, contract research organizations, and industry R&D teams are not eligible, and the account holder must be in a region where the plan is available.
+
+The application is made by the PI or an equivalent lab lead, not by individual members.
 
 1. Open the [program page](https://claude.com/programs/team-plan-for-scientists) and start the verification.
 2. Confirm the institutional affiliation and describe the research briefly.
 3. Wait for the review. Most applications are reviewed within about 5 to 7 business days.
 4. After approval, an email arrives. The PI then sets up the workspace and invites the group, including postdocs, graduate students, and researchers.
-
-Each group can have between 1 and 25 seats. Eligible applicants are PIs or equivalents at accredited universities and nonprofit research institutes in the natural sciences, mathematics, computer science, engineering, and related fields. For-profit companies, contract research organizations, and industry R&D teams are not eligible, and the account holder must be in a region where the plan is available.
 </div>
 
 <div data-lang="id" markdown="1">
-## Cara peneliti utama mendaftar
+## Siapa yang dapat mendaftar dan caranya
 
-Pendaftaran dilakukan oleh peneliti utama (principal investigator atau PI) atau pimpinan lab yang setara, bukan oleh anggota secara perorangan.
+Pemohon yang memenuhi syarat adalah PI atau yang setara di universitas terakreditasi dan lembaga riset nirlaba dalam ilmu alam, matematika, ilmu komputer, teknik, dan bidang terkait. Perusahaan, organisasi riset kontrak, dan tim R&D industri tidak memenuhi syarat, dan pemegang akun harus berada di wilayah yang menyediakan plan ini.
+
+Pendaftaran dilakukan oleh PI atau pimpinan lab yang setara, bukan oleh anggota secara perorangan.
 
 1. Buka [halaman program](https://claude.com/programs/team-plan-for-scientists) dan mulai proses verifikasi.
 2. Konfirmasi afiliasi institusi dan jelaskan risetnya secara singkat.
 3. Tunggu peninjauan. Sebagian besar permohonan ditinjau dalam sekitar 5 sampai 7 hari kerja.
 4. Setelah disetujui, sebuah email akan dikirim. PI kemudian menyiapkan workspace dan mengundang grup, termasuk postdoc, mahasiswa pascasarjana, dan peneliti.
-
-Setiap grup dapat memiliki 1 sampai 25 seat. Pemohon yang memenuhi syarat adalah PI atau yang setara di universitas terakreditasi dan lembaga riset nirlaba dalam ilmu alam, matematika, ilmu komputer, teknik, dan bidang terkait. Perusahaan, organisasi riset kontrak, dan tim R&D industri tidak memenuhi syarat, dan pemegang akun harus berada di wilayah yang menyediakan plan ini.
 </div>
 
 <div data-lang="en" markdown="1">
@@ -81,13 +99,13 @@ Program terpisah bernama AI for Science menawarkan kredit hingga US$50.000 per p
 </div>
 
 <div data-lang="en" markdown="1">
-## What comes next
+## More information
 
-The group will use its seats within the terms of the program. Updates can be followed on Instagram at @agromaterials. For media inquiries, write to agromaterialsrg@atim.ac.id.
+Updates from the group can be followed on Instagram at @agromaterials. For media inquiries, write to agromaterialsrg@atim.ac.id.
 </div>
 
 <div data-lang="id" markdown="1">
-## Tahap berikutnya
+## Informasi lebih lanjut
 
-Grup akan memanfaatkan seat tersebut sesuai ketentuan program. Perkembangannya dapat diikuti di Instagram @agromaterials. Untuk pertanyaan media, hubungi agromaterialsrg@atim.ac.id.
+Perkembangan dari grup dapat diikuti di Instagram @agromaterials. Untuk pertanyaan media, hubungi agromaterialsrg@atim.ac.id.
 </div>
