@@ -8,8 +8,8 @@ summary_id: "Panduan program Claude Team plan for scientists dari Anthropic untu
 author: Agromaterials Research Group
 tags: [Claude, Anthropic, research tools, grant]
 tags_id: [Claude, Anthropic, perangkat riset, hibah]
-thumbnail: blog/claude-team-plan-cover-v2-1100.webp
-thumbnail_card: blog/claude-team-plan-cover-v2-card.webp
+thumbnail: blog/claude-team-plan-cover-v3-1100.webp
+thumbnail_card: blog/claude-team-plan-cover-v3-card.webp
 ---
 <div data-lang="en" markdown="1">
 **Makassar, 15 December 2026** — Anthropic announced the Claude Team plan for scientists on 27 August 2026, opening an initial 10,000 seats for scientists around the world. Agromaterials Research Group, Politeknik ATI Makassar, has signed up and holds 25 seats, made up of one Premium seat and 24 Standard seats. This article explains what the program offers and how a researcher can apply.
