@@ -1,6 +1,10 @@
 # News items. date: YYYY-MM-DD. "html" (English) and "html_id" (Indonesian) are plain text, or may contain links when there is no "url".
 # Optional: "url" (whole row becomes a link, with "Read more"). When the url is a blog post, its cover (photo or illustration) is the thumbnail automatically;
 # for other urls add "image" (under assets/img/, WebP, under 60 KB). With "url" keep the text free of <a> links.
+- date: 2026-12-15
+  html: 'Agromaterials Research Group joins the Claude Team plan for scientists and holds 25 seats for its research team.'
+  html_id: 'Agromaterials Research Group bergabung dalam program Claude Team plan for scientists dan memperoleh 25 seat untuk tim risetnya.'
+  url: /blog/2026/12/15/claude-team-plan-for-scientists/
 - date: 2026-11-30
   html: 'Bimtek on producing cushioning packaging from rice straw fiber, part of the ICARE 2026 grant, held in Soppeng.'
   html_id: 'Bimtek produksi kemasan cushioning berbasis serat jerami padi, bagian dari hibah ICARE 2026, diselenggarakan di Soppeng.'
