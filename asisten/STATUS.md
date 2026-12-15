@@ -3,7 +3,7 @@
 Dipindah dari `CLAUDE.md` pada 2026-11-30. Perbarui di setiap `/handoff`. Isi di bawah memakai bahasa aslinya.
 
 **Sync terakhir:** 2026-12-15. Berikutnya akhir Desember 2026 (jalankan `/sync`, perbarui `usd_idr_fallback`).
-**Update terakhir:** 2026-12-15 (sync, `usd_idr_fallback` 18434).
+**Update terakhir:** 2026-12-15 (kartu hibah dan berita Claude Team plan; sebelumnya sync, `usd_idr_fallback` 18434).
 
 ## Project status
 
@@ -15,7 +15,7 @@ Dipindah dari `CLAUDE.md` pada 2026-11-30. Perbarui di setiap `/handoff`. Isi di
 
 **Rules the owner decided:** blue `#0b3d91` and yellow `#ffd60a` only; no colon (:) in site prose; EN mode shows only English and ID only Indonesian; never invent data; planned research is written as planned; no "Our role" line on grants; vision and mission stay hidden; all rights reserved (`LICENSE`); photos of people only with consent; the repo is public, so no unpublished manuscripts, raw data, or personal contact details. Do not rewrite git history unless the owner asks (done on request on 2026-11-05, 2026-11-07, 2026-11-10, 2026-11-12, 2026-11-13, 2026-11-21, and 2026-11-25).
 
-**Data (kondisi 2026-12-15):** Grants 16 entries (funder names unified, one name per institution); Team has 3 Research Collaborators after the Research Members, plus Agung Ari Purwanto (Kendal).
+**Data (kondisi 2026-12-15):** Grants 17 entries (16 masuk total rupiah, 1 in-kind USD) (funder names unified, one name per institution); Team has 3 Research Collaborators after the Research Members, plus Agung Ari Purwanto (Kendal).
 
 **Open items for the owner:**
 1. Web3Forms key: the contact form key is registered under a personal account, so messages arrive there. Register one with the unit email (agromaterialsrg@atim.ac.id), give Claude the new key, and set the website URL in the Web3Forms panel to the new domain (`agromaterials.atim.ac.id/contact`).
@@ -25,6 +25,7 @@ Dipindah dari `CLAUDE.md` pada 2026-11-30. Perbarui di setiap `/handoff`. Isi di
 3d. Team and About (2026-11-25, live): LinkedIn page set in `lab.social.linkedin`; collaborators Politeknik Industri Furnitur dan Pengolahan Kayu Kendal and Universitas Sipatokkong Mambo added; profile icon order is Scholar, ORCID, Scopus, SINTA, GitHub, LinkedIn (a link shows only when filled; owner: "if there is none, leave it out"). Still without SINTA or LinkedIn: Prof. Zulkifli Djafar and Prof. Rozli Zulkifli. Agung's photo is a soft 200 px crop, ask for a sharper one. The owner should click each profile link once on the live site (the sandbox cannot open them).
 3a. Featured Research has 3 composite papers. The third card (safety cabin paper) has no stated licence and credits the authors' own figure at the owner's instruction (2026-11-13); the checker keeps a WARN reminder, remove the image if the journal objects. Rankings only from the owner, never from memory (sinta and scimagojr are not reachable); only certain rankings are kept. Paper 2 abstract lists 3%, 5%, 7% NaOH while its table and conclusion include 11% (note for the owner).
 3b. Instagram gallery refreshes every 6 hours by workflow; nothing to do unless Behold stops or the workflow turns red. Publications rankings are in for 11 of 25 papers.
+3f. Claude Team plan for scientists (2026-12-15, live): kartu hibah in-kind di `grants.yml` (US$ 6.780 per tahun, `currency: USD`, tidak masuk total rupiah; pemilik memutuskan kartu tetap ada), post panduan program dua bahasa, item berita, sampul infografis `claude-team-plan-cover-v3-*`. Angka di berita hanya US$0 dan US$15; angka US$20 dan US$100 sebagai harga reguler hanya ada di halaman program (artikel bantuan menyebutnya kredit API), jadi selalu ditulis "menurut halaman program". Belum ada nama PI, rencana pemakaian, foto, atau logo Anthropic (butuh izin tertulis). Konfirmasi dengan pemilik bahwa pendaftaran sudah disetujui.
 3e. Pending decisions (2026-12-15): (a) the 6 grants with status `active` all end in 2026, the owner decides which become completed or extended (cushioning program had an extension request); (b) keep or cancel the note "no WhatsApp contact" in `MEMORY.md`.
 4. Review the Indonesian text written by Claude.
 5. Register the new address in Google Search Console and replace old links shared earlier.
@@ -35,5 +36,5 @@ Dipindah dari `CLAUDE.md` pada 2026-11-30. Perbarui di setiap `/handoff`. Isi di
 
 **Periodic routine:** update when something notable happens and do a short review at the end of each month (also refresh `usd_idr_fallback` in `_config.yml`, the reference rate used when the live rate is unavailable): new publications or DOIs, new or changed grants, members and roles, news and posts, changes to titles or contact details. Then run the checker, push to `main`, and update this section.
 
-**Sandbox limits (for Claude):** no access to `github.io`, `atim.ac.id`, Scholar, ORCID, SINTA or LinkedIn (the owner pastes data; check deploys through GitHub Actions). Allowed since 2026-12-15 in the environment "ARG Website": `open.er-api.com` (USD/IDR rate works) and `api.frankfurter.app` (it answers 301, probably moved; the site uses it first in the browser with open.er-api as backup). Only Chromium is available for screenshots, not Safari; avoid `rm -rf` style commands (use `git rm` for tracked files). The git remote may point to the old repo name; it redirects, but set it to `https://github.com/agromaterials/agromaterials.github.io`.
+**Sandbox limits (for Claude):** no access to `github.io`, `atim.ac.id`, Scholar, ORCID, SINTA or LinkedIn (the owner pastes data; check deploys through GitHub Actions). Allowed since 2026-12-15 in the environment "ARG Website": `open.er-api.com` (USD/IDR rate works) and `api.frankfurter.app` (it answers 301, probably moved; the site uses it first in the browser with open.er-api as backup). In a cloud session the repo must be attached with `add_repo` (access push) and cloned; the GitHub MCP tools only read this organisation's repo (403 on writes) until the Claude GitHub App is installed on `agromaterials` with Contents write. Only Chromium is available for screenshots, not Safari; avoid `rm -rf` style commands (use `git rm` for tracked files). The git remote may point to the old repo name; it redirects, but set it to `https://github.com/agromaterials/agromaterials.github.io`.
 
