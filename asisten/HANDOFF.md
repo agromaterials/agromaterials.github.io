@@ -2,6 +2,14 @@
 
 Ditulis ulang oleh `/handoff` di akhir setiap sesi.
 
+## Sesi 2026-12-15
+- **Selesai:** tidak ada perubahan situs di sesi ini selain catatan. Sejak handoff 2026-12-01, `main` hanya bertambah commit otomatis galeri Instagram (19 commit). Checker `--build` 0 error, 17 warning lama. Foto yatim 0 dari 59 file.
+- **Terlambat (perlu dijalankan):** `/sync` bulanan belum pernah dijalankan (jatuh tempo akhir November), dan `usd_idr_fallback` di `_config.yml` masih 18100 bertanggal 2026-11-06. Saya tidak menjalankannya sendiri, menunggu perintah pemilik.
+- **Pertanyaan terbuka:** catatan "tanpa kontak WhatsApp" di `asisten/MEMORY.md` (2026-12-01) ditulis sebelum pemilik memastikan. Pemilik hanya bertanya "perlu nggak sih" dan belum memilih mempertahankan atau membatalkan catatan itu. Situs tidak terpengaruh.
+- **Riwayat:** 22 commit (1 "Initial release", 2 commit kerja, sisanya otomatis Instagram). Tidak dirapikan lagi, karena pemilik belum memintanya sesi ini.
+- **Next step:** 1) `/sync` dan perbarui `usd_idr_fallback`, 2) hibah BPDP 2026 di `_data/grants.yml` (menunggu jumlah, status, periode dari pemilik), 3) bagian Industry Partners di Team (menunggu data dan foto asli), 4) putuskan soal catatan WhatsApp.
+- **Perlu ditanyakan ke pemilik:** jumlah, status, periode hibah BPDP; nama, gelar, peran, foto asli mitra industri; apakah Bhabinkamtibmas boleh tetap disebut di berita Bimtek cushioning; mempertahankan atau membatalkan catatan WhatsApp.
+
 ## Sesi 2026-12-01
 - **Selesai:** berita Bimtek Cushioning Jerami (Soppeng, 27 sampai 29 Nov 2026) terbit sebagai post bertanggal 2026-11-30 (`_posts/2026-11-30-bimtek-icare-cushioning-jerami-soppeng.md`) dan masuk 3 berita terbaru di Home. Bahan dari folder Drive medsos (baca saja). Foto materi 1 diganti dengan foto kiriman pemilik. Atas permintaan pemilik ditambah bagian "Latar dan tujuan program" dan "Sekilas isi tiap materi" (EN dan ID) dari caption Instagram seri #01 sampai #06 dan catatan program, setelah draf direview pemilik. Artikel kini sekitar 2.290 kata, 5 foto.
 - **Aturan isi (dari paket medsos):** tanpa rincian per hari, praktik tidak disebut, tanpa jumlah peserta, nama koperasi, nama pejabat (selain jabatan), nominal, angka target, atau angka statistik BPS. Lini produksi "sedang disiapkan", klaim produk "dirancang". Mitra CV NAF Trinergi Group.

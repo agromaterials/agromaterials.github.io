@@ -2,8 +2,8 @@
 
 Dipindah dari `CLAUDE.md` pada 2026-11-30. Perbarui di setiap `/handoff`. Isi di bawah memakai bahasa aslinya.
 
-**Sync terakhir:** belum pernah (jalankan `/sync` pada akhir November 2026).
-**Update terakhir:** 2026-12-01 (berita Bimtek Cushioning Jerami lengkap, handoff).
+**Sync terakhir:** belum pernah (terlambat sejak akhir November 2026, jalankan `/sync`).
+**Update terakhir:** 2026-12-15 (handoff; `/sync` dan `usd_idr_fallback` terlambat).
 
 ## Project status
 
