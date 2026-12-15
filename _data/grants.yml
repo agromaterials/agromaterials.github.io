@@ -91,6 +91,22 @@
   status: active
   url: ""
 
+- title: "Claude Team Plan for Scientists"
+  title_id: "Claude Team Plan for Scientists"
+  funder: "Anthropic"
+  funder_id: "Anthropic"
+  scheme: "Claude Team plan for scientists"
+  scheme_id: "Claude Team plan for scientists"
+  amount: "In-kind US$ 6,780"
+  amount_value: 6780
+  currency: USD
+  year_start: 2026
+  year_end: 2027
+  status: active
+  desc: "Discounted Claude Team plan seats for 25 group members (1 Premium, 24 Standard) for 12 months from 15 December 2026. The program saves the group about US$6,780 per year (about Rp 125 million at the 15 December 2026 rate) compared with the regular seat prices listed on the program page. This is in-kind support, not cash funding, and it is not counted in the total above."
+  desc_id: "Seat Claude Team plan bersubsidi untuk 25 anggota grup (1 Premium, 24 Standard) selama 12 bulan sejak 15 Desember 2026. Program ini menghemat sekitar US$6.780 per tahun (sekitar Rp 125 juta dengan kurs 15 Desember 2026) dibandingkan harga reguler seat yang tercantum di halaman program. Ini dukungan in-kind, bukan dana tunai, dan tidak dihitung dalam total di atas."
+  url: "https://claude.com/programs/team-plan-for-scientists"
+
 - title: "Design and Development of a Bamboo Fiber Extraction Machine with AI-Based Automatic Grinding Control"
   title_id: "Rancang Bangun Mesin Ekstraksi Serat Bambu dengan Kontrol Penggilingan Otomatis Berbasis Artificial Intelligence"
   funder: "Ministry of Industry"
