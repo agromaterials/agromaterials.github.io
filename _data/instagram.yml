@@ -1,5 +1,5 @@
 # Home Instagram gallery. Written by tools/fetch_instagram.py (workflow Update Instagram gallery), do not edit by hand.
-# Updated 2026-12-22 00:28 UTC from the Instagram feed.
+# Updated 2026-12-22 13:53 UTC from the Instagram feed.
 enabled: true
 tiles:
   - image: "social/ig-18518662756102297.webp"
