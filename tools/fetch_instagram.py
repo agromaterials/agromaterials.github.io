@@ -9,7 +9,7 @@ What it does:
   1. (token mode only) refreshes the token,
   2. reads the newest posts (photos, carousels, videos and reels),
   3. downloads each picture, crops it to a 480x600 (4:5 portrait) WebP in assets/img/social/,
-  4. rewrites _data/instagram.yml (tiles with the post link) and turns the gallery on.
+  4. rewrites _data/instagram.yml (tiles with the post link) and turns the gallery on, only when the posts changed.
 Without a token it does nothing (exit 0). If the API refuses, it exits with an error so the workflow turns red.
 Only the Python standard library and Pillow are used. The token is never printed.
 Environment for tests: IG_API_BASE (default https://graph.instagram.com), IG_ROOT (repo folder), IG_COUNT (default 4).
@@ -135,7 +135,13 @@ def main():
     for t in tiles:
         lines += [f"  - image: {json.dumps(t['image'])}", f"    alt: {json.dumps(t['alt'], ensure_ascii=False)}",
                   f"    url: {json.dumps(t['url'])}", f"    type: {t['type']}"]
-    DATA.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    # The "# Updated" time alone is not a change: without this check every run would make a commit and a rebuild.
+    body = lambda text: [l for l in text.splitlines() if not l.startswith("# Updated ")]
+    new = "\n".join(lines) + "\n"
+    if DATA.exists() and body(DATA.read_text(encoding="utf-8")) == body(new):
+        print("The posts are the same as before: the data file is left as it is.")
+        return 0
+    DATA.write_text(new, encoding="utf-8")
     print(f"Gallery updated with {len(tiles)} posts.")
     return 0
 
