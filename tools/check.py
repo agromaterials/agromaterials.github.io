@@ -315,6 +315,20 @@ if "--build" in sys.argv:
                 if not (target.exists() or (target / "index.html").exists()):
                     broken.add(f"{page.relative_to(site)} -> {attr}")
         for b in sorted(broken)[:15]: err(f"broken internal link {b}")
+        # Google index: the sitemap lists only real pages, and internal links do not go through a redirect
+        sm = (site / "sitemap.xml").read_text(encoding="utf-8")
+        if "/google1f7dc11973295fd2.html" in sm: err("sitemap.xml lists the Search Console verification file")
+        if not (site / "google1f7dc11973295fd2.html").exists(): err("the Search Console verification file is missing from the build")
+        for loc in re.findall(r"<loc>([^<]+)</loc>", sm):
+            pg = site / re.sub(r"^https?://[^/]+/", "", loc) / "index.html"
+            if not pg.exists(): err(f"sitemap address without a page: {loc}")
+            elif f'<link rel="canonical" href="{loc}">' not in pg.read_text(encoding="utf-8"): err(f"canonical address differs from the sitemap: {loc}")
+        noslash = set()
+        for page in site.rglob("*.html"):
+            for attr in re.findall(r'href="(/[^"#?]*)', page.read_text(encoding="utf-8")):
+                if not attr.startswith("//") and not attr.endswith("/") and (site / attr.lstrip("/") / "index.html").exists():
+                    noslash.add(f"{page.relative_to(site)} -> {attr}")
+        for b in sorted(noslash)[:15]: err(f"internal link without the final slash (it redirects) {b}")
         # numbers shown on the site must match the data
         home = (site / "index.html").read_text(encoding="utf-8")
         m = re.search(r'class="hero-stats">(.*?)</ul>', home, re.S)

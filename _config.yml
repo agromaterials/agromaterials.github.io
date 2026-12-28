@@ -79,6 +79,13 @@ permalink: /blog/:year/:month/:day/:title/
 plugins:
   - jekyll-sitemap
 
+# The Search Console verification file must stay online but is not a page for Google's index
+defaults:
+  - scope:
+      path: google1f7dc11973295fd2.html
+    values:
+      sitemap: false
+
 exclude:
   - resources.html   # hidden page (see show_pages)
   - deadlines.html   # hidden page (see show_pages)

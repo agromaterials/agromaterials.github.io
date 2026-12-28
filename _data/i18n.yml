@@ -49,6 +49,7 @@ pub_empty: { en: "No publications match your filters.", id: "Tidak ada publikasi
 # ---- Blog ----
 no_posts: { en: "No posts yet.", id: "Belum ada artikel." }
 all_posts: { en: "All posts", id: "Semua artikel" }
+more_posts: { en: "More articles", id: "Artikel lainnya" }
 
 # ---- Calendar ----
 type_conference: { en: "conference", id: "konferensi" }

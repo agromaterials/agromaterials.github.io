@@ -1242,3 +1242,11 @@ html.is-home { background-color: var(--primary-darker); }
 @media (max-width: 900px) { .ig-grid li { width: calc((100% - .9rem) / 2); max-width: 300px; } }
 @media (max-width: 520px) { .ig-grid { gap: .6rem; } .ig-grid li { width: calc((100% - .6rem) / 2); } }
 @media (prefers-reduced-motion: reduce) { .ig-tile img, .ig-hover { -webkit-transition: none; transition: none; } .ig-tile:hover img { -webkit-transform: none; transform: none; } }
+/* Links to other articles at the end of a post */
+.post-more { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.post-more h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
+.post-more ul { list-style: none; margin: 0; padding: 0; }
+.post-more li { padding: .7rem 0; border-bottom: 1px solid var(--border); }
+.post-more li:last-child { border-bottom: 0; }
+.post-more a { font-weight: 500; }
+.post-more-date { display: block; margin-top: .15rem; font-size: .82rem; color: var(--text-secondary); }

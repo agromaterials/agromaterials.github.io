@@ -16,4 +16,14 @@ layout: default
   <div class="post-body">
     {{ content }}
   </div>
+  {% if site.posts.size > 1 %}
+  <nav class="post-more" aria-labelledby="postMoreTitle">
+    <h2 id="postMoreTitle">{% include t.html key="more_posts" %}</h2>
+    <ul>
+      {% assign shown = 0 %}{% for p in site.posts %}{% if p.url != page.url and shown < 4 %}{% assign shown = shown | plus: 1 %}
+      <li><a href="{{ p.url | relative_url }}">{% include tt.html en=p.title id=p.title_id %}</a><span class="post-more-date">{% include date-long.html d=p.date %}</span></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
 </article>
